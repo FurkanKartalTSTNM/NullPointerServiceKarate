@@ -6,8 +6,8 @@ import com.intuit.karate.junit5.Karate;
 class UsersTest {
 
     @Karate.Test
-    Karate testUi() {
-        return Karate.run("");
+    Karate testSingle() {
+        return Karate.run("classpath:features/test.feature");
     }
 
 }
